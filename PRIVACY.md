@@ -23,7 +23,9 @@ From version 1.1 on, the app tells us how far people get in it, so that we know 
 
 Each of these is sent once, with the day, the week the app was first opened, the app's version and whether the device is an iPhone or an iPhone Duo. There is no name, no account and no number for you, your device or your visit, so we can't tell which steps belong to the same person. It is not used for ads or tracking, and not sold.
 
-TelemetryDeck receives and counts this for us. As with anything sent over the internet, your network address is visible to its servers while they receive it; the app doesn't add it. [TelemetryDeck's privacy page](https://telemetrydeck.com/privacy/)
+TelemetryDeck receives and counts this for us. As with anything sent over the internet, your network address is visible to the servers that receive it, while they do; the app doesn't add it. [TelemetryDeck's privacy page](https://telemetrydeck.com/privacy/)
+
+From version 1.2 on, our own server hears it too when the app is opened for the first time, so that we know somebody new is here. It gets the name of the app and whether the device is an iPhone or an iPhone Duo, and nothing else. It runs at Cloudflare, tells us within a few hours and then deletes this, after 30 days at the latest.
 
 To turn it off, open the Settings app, find Pose Please and switch off "Count my steps". Nothing more is sent then, and what was still waiting on your device is deleted. What was sent before can't be traced back to you, so we can't pick it out and delete it.
 
@@ -41,4 +43,4 @@ Write to [acloudbrew@proton.me](mailto:acloudbrew@proton.me). This app is made b
 
 ---
 
-ACLOUDBREW STUDIOS LLC. Last changed 26 December 2026
+ACLOUDBREW STUDIOS LLC. Last changed 27 December 2026
